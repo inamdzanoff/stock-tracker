@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Real-time Stock Market Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>📈 Stock Tracker</h1>
+
+    <div class="search">
+      <select id="symbol">
+        <option value="AAPL">Apple (AAPL)</option>
+        <option value="TSLA">Tesla (TSLA)</option>
+        <option value="MSFT">Microsoft (MSFT)</option>
+        <option value="GOOGL">Google (GOOGL)</option>
+        <option value="AMZN">Amazon (AMZN)</option>
+      </select>
+      <button onclick="getStock()">Search</button>
+    </div>
+
+    <p id="price">Enter stock symbol</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
